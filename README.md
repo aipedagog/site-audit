@@ -6,8 +6,8 @@
 стороны, слабые места, топ-правки, мнения по советникам.
 
 ## Что нужно
-- Скилл **`alena-council`** (опрос нескольких моделей одним ключом):
-  https://github.com/aipedagog/alena-council
+- Скилл **`conclave`** (опрос нескольких моделей одним ключом):
+  https://github.com/aipedagog/conclave
 - **Firecrawl MCP** для снятия страницы (свой ключ Firecrawl). Если не подключён —
   можно сохранить текст страницы вручную.
 
@@ -15,12 +15,12 @@
 Попроси Claude Code:
 
 > Поставь скилл из репозитория https://github.com/aipedagog/site-audit
-> в мою папку скиллов (~/.claude/skills). И поставь рядом alena-council.
+> в мою папку скиллов (~/.claude/skills). И поставь рядом conclave.
 
 Или вручную:
 ```bash
 git clone https://github.com/aipedagog/site-audit ~/.claude/skills/site-audit
-git clone https://github.com/aipedagog/alena-council ~/.claude/skills/alena-council
+git clone https://github.com/aipedagog/conclave ~/.claude/skills/conclave
 ```
 
 ## Автор

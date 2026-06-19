@@ -8,11 +8,11 @@ description: Аудит сайта или лендинга советом ИИ. 
 Берёт живой сайт, даёт его прочитать НЕСКОЛЬКИМ разным моделям с чистого листа
 (тест: понятен ли продукт сам по себе) и собирает честный разбор.
 
-Опирается на скилл **`alena-council`** (совет ИИ) для независимых мнений моделей —
-поставь его рядом: github.com/aipedagog/alena-council
+Опирается на скилл **`conclave`** (совет ИИ) для независимых мнений моделей —
+поставь его рядом: github.com/aipedagog/conclave
 
 ## Что нужно
-- Скилл `alena-council` (для опроса нескольких моделей одним ключом).
+- Скилл `conclave` (для опроса нескольких моделей одним ключом).
 - **Firecrawl MCP** для снятия страницы (`firecrawl_scrape`) — подключается в Claude Code,
   нужен свой ключ Firecrawl. Если Firecrawl не подключён — можно снять текст страницы любым
   доступным способом и сохранить в файл.
@@ -34,7 +34,7 @@ description: Аудит сайта или лендинга советом ИИ. 
 
 3. **Спросить совет:**
    ```
-   python3 ~/.claude/skills/alena-council/scripts/council_ask.py --prompt-file /tmp/audit_q.txt
+   python3 ~/.claude/skills/conclave/scripts/council_ask.py --prompt-file /tmp/audit_q.txt
    ```
    Свой ответ (Claude) сформировать независимо.
 
@@ -62,4 +62,4 @@ description: Аудит сайта или лендинга советом ИИ. 
 
 ## Файлы
 - `scripts/render_audit.py` — JSON-разбор → HTML на рабочий стол.
-- Мнения моделей: `~/.claude/skills/alena-council/scripts/council_ask.py`.
+- Мнения моделей: `~/.claude/skills/conclave/scripts/council_ask.py`.
